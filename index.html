@@ -3,19 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090b10">
-  <meta name="description" content="Michael's corner of the internet: Roblox, favorite games, and good food.">
-  <title>Michael — Games, food &amp; fun</title>
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Michael's gaming corner: Roblox, Roblox Rivals, Hypershot, Flipit, and snacks.">
+  <title>Michael's Game Zone</title>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #090b10;
-      --surface: #11141c;
-      --text: #f2f3f5;
-      --muted: #9a9eaa;
+      --bg: #090909;
+      --surface: #171615;
+      --text: #f7f4f1;
+      --muted: #aaa39d;
       --line: rgba(255, 255, 255, .1);
-      --lime: #c6ff6b;
-      --cyan: #75e6de;
+      --accent: #ff7417;
+      --accent-light: #ffb347;
       --display: "Arial", "Helvetica Neue", sans-serif;
       --body: "Arial", "Helvetica Neue", sans-serif;
     }
@@ -25,8 +25,8 @@
     body {
       margin: 0;
       background:
-        radial-gradient(ellipse at 82% 13%, rgba(76, 122, 113, .12), transparent 34rem),
-        radial-gradient(ellipse at 12% 58%, rgba(93, 72, 131, .1), transparent 32rem),
+        radial-gradient(ellipse at 82% 13%, rgba(255, 116, 23, .13), transparent 34rem),
+        radial-gradient(ellipse at 12% 58%, rgba(255, 179, 71, .07), transparent 32rem),
         var(--bg);
       color: var(--text);
       font: 16px/1.6 var(--body);
@@ -34,11 +34,11 @@
     }
     a { color: inherit; text-decoration: none; }
     button, a { -webkit-tap-highlight-color: transparent; }
-    button:focus-visible, a:focus-visible { outline: 2px solid var(--lime); outline-offset: 5px; }
+    button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
     .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
     .eyebrow {
       display: inline-flex; align-items: center; gap: 10px;
-      color: var(--lime); font-size: .72rem; font-weight: 700;
+      color: var(--accent); font-size: .72rem; font-weight: 700;
       letter-spacing: .16em; text-transform: uppercase;
     }
     .eyebrow::before { content: ""; width: 22px; height: 1px; background: currentColor; }
@@ -53,44 +53,45 @@
     .topbar {
       position: sticky; z-index: 10; top: 0;
       border-bottom: 1px solid rgba(255,255,255,.07);
-      background: rgba(9,11,16,.78); backdrop-filter: blur(18px);
+      background: rgba(9,9,9,.84); backdrop-filter: blur(18px);
     }
     .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 700; letter-spacing: -.03em; }
     .brand-mark {
       display: grid; width: 32px; height: 32px; place-items: center;
-      border: 1px solid rgba(198,255,107,.55); border-radius: 10px;
-      color: var(--lime); font-size: .78rem;
+      border: 1px solid rgba(255,116,23,.65); border-radius: 8px;
+      color: var(--accent); font-size: .78rem;
     }
     .nav-links { display: flex; align-items: center; gap: clamp(18px, 3vw, 38px); }
     .nav-links a { color: #b6bac4; font-size: .86rem; transition: color .2s ease; }
-    .nav-links a:hover { color: var(--lime); }
+    .nav-links a:hover { color: var(--accent); }
     .nav-cta {
       padding: 10px 15px; border: 1px solid var(--line); border-radius: 8px;
       color: var(--text) !important;
     }
-    .nav-cta:hover { border-color: var(--lime); }
+    .nav-cta:hover { border-color: var(--accent); }
 
     .hero { position: relative; overflow: hidden; padding: 104px 0 98px; }
     .hero::after {
       position: absolute; z-index: -1; top: -100px; right: -110px;
       width: min(58vw, 660px); aspect-ratio: 1;
-      border: 1px solid rgba(198,255,107,.13); border-radius: 50%;
-      box-shadow: 0 0 0 65px rgba(198,255,107,.018), 0 0 0 130px rgba(117,230,222,.018);
+      border: 1px solid rgba(255,116,23,.18); border-radius: 50%;
+      box-shadow: 0 0 0 65px rgba(255,116,23,.025), 0 0 0 130px rgba(255,179,71,.018);
       content: "";
     }
     .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(280px, .75fr); align-items: center; gap: 56px; }
     .availability { margin-bottom: 28px; }
     .availability .dot {
-      width: 8px; height: 8px; border-radius: 50%; background: var(--lime);
-      box-shadow: 0 0 12px var(--lime);
+      width: 8px; height: 8px; border-radius: 2px; background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
     }
     .availability { display: inline-flex; align-items: center; gap: 10px; color: #c5c9d1; font-size: .78rem; }
+    .status-tag { padding: 2px 6px; border: 1px solid rgba(255,116,23,.4); border-radius: 4px; color: var(--accent); font: .6rem monospace; letter-spacing: .08em; }
     h1 {
       max-width: 690px; margin: 0; font: 500 clamp(3.8rem, 9.5vw, 7.6rem)/.92 var(--display);
       letter-spacing: -.085em;
     }
-    h1 span { color: var(--lime); }
+    h1 span { color: var(--accent); }
     .hero-copy { max-width: 520px; margin: 26px 0 30px; color: #a9adb8; font-size: clamp(1rem, 1.6vw, 1.15rem); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .button {
@@ -99,46 +100,62 @@
       font-size: .87rem; font-weight: 700; transition: transform .2s, border-color .2s, background .2s;
     }
     .button:hover { transform: translateY(-2px); }
-    .button-primary { background: var(--lime); color: #11150b; }
-    .button-primary:hover { background: #d7ff9a; }
+    .button-primary { background: var(--accent); color: #170a00; }
+    .button-primary:hover { background: #ff9146; }
     .button-secondary { border-color: var(--line); color: var(--text); }
     .button-secondary:hover { border-color: rgba(255,255,255,.35); }
     .arrow { font-size: 1.1em; }
 
     .visual {
       position: relative; display: grid; min-height: 390px; place-items: center;
-      border: 1px solid rgba(255,255,255,.09); border-radius: 20px;
-      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+      border: 1px solid rgba(255,116,23,.28); border-radius: 12px;
+      background: linear-gradient(145deg, rgba(255,116,23,.09), rgba(255,255,255,.012));
       overflow: hidden;
     }
     .visual::before {
       position: absolute; inset: 0;
-      background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+      background-image: linear-gradient(rgba(255,116,23,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,116,23,.08) 1px, transparent 1px);
       background-size: 34px 34px; mask-image: linear-gradient(135deg, black, transparent 75%);
       content: "";
     }
-    .orbit { position: absolute; width: 260px; height: 260px; border: 1px solid rgba(198,255,107,.2); border-radius: 50%; transform: rotate(-28deg) scaleY(.48); }
-    .orbit-two { width: 310px; height: 310px; border-color: rgba(117,230,222,.15); transform: rotate(38deg) scaleY(.48); }
-    .orb {
-      position: relative; width: 164px; aspect-ratio: 1; border-radius: 50%;
-      background: radial-gradient(circle at 34% 28%, #e0ffad, #a5e64d 22%, #6f9c36 46%, #172018 75%);
-      box-shadow: 0 0 48px rgba(198,255,107,.18), inset -18px -18px 34px rgba(0,0,0,.4);
+    .arena-floor {
+      position: absolute; bottom: 17%; left: 12%; width: 76%; height: 90px;
+      border-top: 1px solid rgba(255,116,23,.65);
+      background: repeating-linear-gradient(90deg, transparent 0 42px, rgba(255,116,23,.14) 43px 44px);
+      transform: perspective(110px) rotateX(56deg);
+      box-shadow: 0 -7px 24px rgba(255,116,23,.13);
     }
-    .orb::after {
-      position: absolute; inset: -35px; border: 1px solid rgba(198,255,107,.3);
-      border-radius: 50%; transform: rotateX(68deg); content: "";
+    .block-avatar { position: relative; z-index: 1; width: 116px; height: 150px; filter: drop-shadow(0 18px 20px rgba(0,0,0,.55)); }
+    .avatar-head {
+      position: absolute; z-index: 1; top: 0; left: 17px; width: 82px; height: 68px;
+      border: 3px solid #542306; border-radius: 7px;
+      background: linear-gradient(145deg, #ffb347, #ff7417 68%, #c5440b);
+      box-shadow: inset 0 5px 0 rgba(255,255,255,.2);
     }
+    .avatar-head i { position: absolute; top: 26px; left: 19px; width: 8px; height: 9px; border-radius: 2px; background: #21140e; }
+    .avatar-head i + i { left: 52px; }
+    .avatar-body {
+      position: absolute; top: 73px; left: 10px; width: 96px; height: 69px;
+      border: 3px solid #542306; border-radius: 5px;
+      background: linear-gradient(135deg, #ff7417, #a9360b);
+    }
+    .avatar-arm {
+      position: absolute; top: 79px; width: 24px; height: 61px; border: 3px solid #542306;
+      border-radius: 5px; background: linear-gradient(90deg, #e1d4ca, #aa9b90);
+    }
+    .arm-left { left: -5px; transform: rotate(8deg); }
+    .arm-right { right: -5px; transform: rotate(-8deg); }
     .visual-label { position: absolute; right: 20px; bottom: 17px; color: #878c98; font: .68rem/1.4 monospace; letter-spacing: .08em; }
     .visual-index { position: absolute; top: 18px; left: 20px; color: #8d929c; font: .7rem monospace; }
 
     .ticker { border-block: 1px solid var(--line); overflow: hidden; }
     .ticker-inner { display: flex; justify-content: space-between; gap: 28px; padding: 21px 0; color: #a5a9b3; font-size: .74rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
     .ticker-inner span { white-space: nowrap; }
-    .ticker-inner span::before { content: "✳"; margin-right: 10px; color: var(--lime); }
+    .ticker-inner span::before { content: "✳"; margin-right: 10px; color: var(--accent); }
 
     .about-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; align-items: start; }
     .about-note { position: sticky; top: 110px; padding: 26px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.025); }
-    .note-symbol { color: var(--lime); font-size: 1.7rem; }
+    .note-symbol { color: var(--accent); font-size: 1.7rem; }
     .about-note p { margin: 12px 0 0; color: #c2c5ce; font-size: .95rem; }
     .about-main h2 { margin: 0 0 22px; font: 500 clamp(2.5rem, 5vw, 4rem)/1.05 var(--display); letter-spacing: -.06em; }
     .about-main > p { color: var(--muted); font-size: 1.04rem; }
@@ -154,56 +171,67 @@
       padding: 26px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
       background: var(--surface); transition: transform .25s, border-color .25s;
     }
-    .project:hover { transform: translateY(-4px); border-color: rgba(198,255,107,.35); }
+    .project:hover { transform: translateY(-4px); border-color: rgba(255,116,23,.55); }
     .project-art { position: absolute; inset: 0 0 auto; height: 210px; overflow: hidden; opacity: .9; }
     .project-content { position: relative; z-index: 1; margin-top: auto; }
-    .project-tag { display: inline-block; margin-bottom: 13px; color: var(--lime); font: .7rem monospace; letter-spacing: .1em; text-transform: uppercase; }
+    .project-tag { display: inline-block; margin-bottom: 13px; color: var(--accent); font: .7rem monospace; letter-spacing: .1em; text-transform: uppercase; }
     .project h3 { margin: 0 0 7px; font-size: 1.35rem; letter-spacing: -.04em; }
     .project p { max-width: 390px; margin: 0; color: var(--muted); font-size: .9rem; }
+    .project-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; color: var(--accent); font-size: .84rem; font-weight: 700; }
+    .project-link:hover { color: var(--accent-light); }
     .project-number { position: absolute; z-index: 1; top: 24px; right: 25px; color: rgba(255,255,255,.5); font: .75rem monospace; }
-    .art-interface { background: radial-gradient(ellipse at 65% 20%, rgba(117,230,222,.18), transparent 45%); }
+    .art-interface { background: radial-gradient(ellipse at 65% 20%, rgba(255,179,71,.2), transparent 45%); }
     .interface-card {
       position: absolute; top: 30px; left: 13%; width: 74%; height: 150px; padding: 16px;
-      border: 1px solid rgba(255,255,255,.16); border-radius: 10px;
+      border: 1px solid rgba(255,116,23,.3); border-radius: 8px;
       background: rgba(14,18,24,.82); transform: rotate(-4deg);
       box-shadow: 0 20px 50px #0008;
     }
     .interface-top { display: flex; justify-content: space-between; color: #a5acb6; font: .55rem monospace; }
     .interface-chart { position: relative; height: 88px; margin-top: 14px; border-bottom: 1px solid #ffffff22; background: repeating-linear-gradient(to bottom, transparent 0 21px, #ffffff0c 22px); }
     .interface-chart svg { width: 100%; height: 100%; overflow: visible; }
-    .art-type { display: grid; place-items: center; background: radial-gradient(ellipse at 48% 55%, rgba(198,255,107,.14), transparent 50%); }
-    .type-mark { color: rgba(226,255,184,.9); font: 800 clamp(5rem, 12vw, 9rem)/1 var(--display); letter-spacing: -.1em; text-shadow: 0 0 50px rgba(198,255,107,.25); transform: rotate(-8deg); }
-    .art-system { background: radial-gradient(ellipse at 45% 45%, rgba(150,117,230,.2), transparent 55%); }
-    .system-shape { position: absolute; top: 30px; left: 50%; width: 145px; height: 145px; border: 1px solid rgba(201,184,255,.5); transform: translateX(-50%) rotate(45deg); }
-    .system-shape::before, .system-shape::after { position: absolute; inset: 20px; border: 1px solid rgba(201,184,255,.3); content: ""; }
-    .system-shape::after { inset: 40px; background: rgba(162,135,234,.09); }
+    .art-type { display: grid; place-items: center; background: radial-gradient(ellipse at 48% 55%, rgba(255,116,23,.2), transparent 50%); }
+    .type-mark { color: rgba(255,190,128,.95); font: 800 clamp(5rem, 12vw, 9rem)/1 var(--display); letter-spacing: -.1em; text-shadow: 0 0 50px rgba(255,116,23,.35); transform: rotate(-8deg); }
+    .art-system { background: radial-gradient(ellipse at 45% 45%, rgba(255,179,71,.2), transparent 55%); }
+    .system-shape { position: absolute; top: 30px; left: 50%; width: 145px; height: 145px; border: 1px solid rgba(255,179,71,.6); transform: translateX(-50%) rotate(45deg); }
+    .system-shape::before, .system-shape::after { position: absolute; inset: 20px; border: 1px solid rgba(255,179,71,.35); content: ""; }
+    .system-shape::after { inset: 40px; background: rgba(255,116,23,.12); }
     .art-motion { background: radial-gradient(ellipse at 45% 38%, rgba(255,143,110,.18), transparent 55%); }
     .motion-lines { position: absolute; top: 46px; left: 10%; width: 80%; height: 110px; }
     .motion-lines i { position: absolute; display: block; width: 72%; height: 46px; border: 1px solid rgba(255,174,144,.45); border-radius: 50%; transform: rotate(-20deg); }
     .motion-lines i:nth-child(2) { top: 17px; left: 12%; transform: rotate(16deg); border-color: rgba(255,214,177,.55); }
     .motion-lines i:nth-child(3) { top: 33px; left: 4%; transform: rotate(-8deg); border-color: rgba(255,143,110,.35); }
+    .art-snack { display: grid; place-items: center; background: radial-gradient(ellipse at 50% 50%, rgba(255,116,23,.23), transparent 56%); }
+    .snack-mark {
+      display: grid; width: 126px; height: 76px; place-items: center; border: 2px solid #ffb347;
+      border-radius: 12px; background: linear-gradient(135deg, #f8a329, #8b3512);
+      box-shadow: 0 15px 40px rgba(255,116,23,.2); color: #1a0c04;
+      font: 800 2.7rem/1 var(--display); transform: rotate(-8deg);
+    }
+    .art-nerd { display: grid; place-items: center; background: radial-gradient(ellipse at 50% 50%, rgba(255,116,23,.16), transparent 56%); }
+    .nerd-mark { color: #ffb347; font: 800 clamp(2.5rem, 7vw, 4.5rem)/1 var(--display); letter-spacing: -.08em; text-shadow: 0 0 34px rgba(255,116,23,.35); transform: rotate(-6deg); }
 
     .approach-grid { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
     .approach-item { min-height: 220px; padding: 26px; border-right: 1px solid var(--line); }
     .approach-item:last-child { border-right: 0; }
-    .approach-item .step { color: var(--lime); font: .72rem monospace; }
+    .approach-item .step { color: var(--accent); font: .72rem monospace; }
     .approach-item h3 { margin: 28px 0 8px; font-size: 1.05rem; }
     .approach-item p { margin: 0; color: var(--muted); font-size: .88rem; }
 
     .contact { padding: 30px 0 100px; }
     .contact-box {
       position: relative; display: flex; align-items: end; justify-content: space-between; gap: 28px;
-      padding: clamp(30px, 6vw, 68px); border: 1px solid rgba(198,255,107,.24); border-radius: 18px;
-      background: radial-gradient(ellipse at 90% 10%, rgba(198,255,107,.11), transparent 40%), #10140f;
+      padding: clamp(30px, 6vw, 68px); border: 1px solid rgba(255,116,23,.38); border-radius: 12px;
+      background: radial-gradient(ellipse at 90% 10%, rgba(255,116,23,.14), transparent 40%), #15110e;
       overflow: hidden;
     }
     .contact-box h2 { max-width: 600px; margin: 14px 0 13px; font: 500 clamp(2.5rem, 6vw, 5rem)/.98 var(--display); letter-spacing: -.07em; }
-    .contact-box p { max-width: 460px; margin: 0; color: #a9afa4; }
-    .contact-icon { position: absolute; top: 28px; right: 34px; color: rgba(198,255,107,.18); font-size: 6rem; line-height: 1; }
+    .contact-box p { max-width: 460px; margin: 0; color: #b7aaa0; }
+    .contact-icon { position: absolute; top: 28px; right: 34px; color: rgba(255,116,23,.2); font-size: 6rem; line-height: 1; }
     .footer { padding: 24px 0; border-top: 1px solid var(--line); }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 18px; color: #8c909b; font-size: .77rem; }
     .footer-links { display: flex; gap: 22px; }
-    .footer-links a:hover { color: var(--lime); }
+    .footer-links a:hover { color: var(--accent); }
 
     @media (max-width: 760px) {
       .wrap { width: min(100% - 36px, 560px); }
@@ -233,7 +261,7 @@
       .ticker-inner { justify-content: flex-start; overflow: hidden; }
       .ticker-inner span:nth-child(n+4) { display: none; }
       .visual { min-height: 280px; }
-      .orb { width: 136px; }
+      .block-avatar { transform: scale(.9); }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
@@ -248,9 +276,9 @@
       </a>
       <div class="nav-links">
         <a href="#about">About</a>
-        <a href="#work">My favorites</a>
+        <a href="#work">Loadout</a>
         <a href="#approach">More fun</a>
-        <a class="nav-cta" href="#contact">Jump in <span aria-hidden="true">↘</span></a>
+        <a class="nav-cta" href="#flipit">Play Flipit <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
@@ -259,27 +287,31 @@
     <section class="hero" id="home">
       <div class="hero-grid wrap">
         <div>
-          <div class="availability"><span class="dot" aria-hidden="true"></span> Player one: Michael</div>
-          <h1>Game on.<br><span>Snack time.</span></h1>
-          <p class="hero-copy">Hi, I’m Michael. I’m into Roblox, action-packed games, and finding something delicious to eat. Here are a few of my favorite things.</p>
+          <div class="availability"><span class="dot" aria-hidden="true"></span> PLAYER ONE: MICHAEL <span class="status-tag">ONLINE</span></div>
+          <h1>Game on.<br><span>Level up.</span></h1>
+          <p class="hero-copy">Welcome to my game zone. I’m into Roblox, fast rounds, clever word games, and the legendary two-Mars-bar snack break.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">See my favorites <span class="arrow" aria-hidden="true">↓</span></a>
-            <a class="button button-secondary" href="index.html" download="michael-homepage.html">Download this page <span class="arrow" aria-hidden="true">↧</span></a>
+            <a class="button button-primary" href="#work">View my loadout <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="https://github.com/mikeandikes1/flipit" target="_blank" rel="noopener noreferrer">Check out Flipit <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="visual" role="img" aria-label="Abstract glowing lime orb surrounded by orbital rings">
-          <span class="visual-index">FIG. 01 — POSSIBILITY</span>
-          <span class="orbit" aria-hidden="true"></span>
-          <span class="orbit orbit-two" aria-hidden="true"></span>
-          <span class="orb" aria-hidden="true"></span>
-          <span class="visual-label">ALWAYS IN PROGRESS&nbsp; / &nbsp;∞</span>
+        <div class="visual" role="img" aria-label="Orange blocky game avatar in a dark digital arena">
+          <span class="visual-index">LOBBY 01 / READY</span>
+          <span class="arena-floor" aria-hidden="true"></span>
+          <span class="block-avatar" aria-hidden="true">
+            <span class="avatar-head"><i></i><i></i></span>
+            <span class="avatar-body"></span>
+            <span class="avatar-arm arm-left"></span>
+            <span class="avatar-arm arm-right"></span>
+          </span>
+          <span class="visual-label">CHECKPOINT SAVED / NEXT ROUND</span>
         </div>
       </div>
     </section>
 
     <div class="ticker" aria-label="Areas of interest">
       <div class="ticker-inner wrap">
-        <span>Roblox</span><span>Roblox Rivals</span><span>Hypershot</span><span>Good food</span>
+        <span>Roblox</span><span>Rivals</span><span>Hypershot</span><span>Flipit</span><span>Snack mode</span>
       </div>
     </div>
 
@@ -292,13 +324,13 @@
         <div class="about-main">
           <span class="eyebrow">A little about me</span>
           <h2>Roblox, rivals, and really good bites.</h2>
-          <p>I like jumping into Roblox and checking out different games. Roblox Rivals and Hypershot bring the action, and there's always time to think about what to eat next.</p>
-          <p>This page is all about a few things I enjoy. The games, art, and snacks are here for fun—no scores, stats, or gamer bragging required.</p>
+          <p>I like jumping into Roblox, playing Roblox Rivals and Hypershot, and taking on a good word-game challenge. Flipit is a word game inspired by Wordle, with its own twist.</p>
+          <p>My ideal power-up? Two Mars bars. And if I call my friends “nerds,” it’s all friendly lobby banter—they’re my team.</p>
           <div class="principles">
             <div class="principle"><strong>Pick a game</strong><span>There’s always something new to try.</span></div>
             <div class="principle"><strong>Play for fun</strong><span>Enjoy the round, win or lose.</span></div>
             <div class="principle"><strong>Take a break</strong><span>Every player needs a reset.</span></div>
-            <div class="principle"><strong>Grab a snack</strong><span>The perfect power-up.</span></div>
+            <div class="principle"><strong>Snack loadout</strong><span>Two Mars bars. Legendary.</span></div>
           </div>
         </div>
       </div>
@@ -307,41 +339,51 @@
     <section class="section work" id="work">
       <div class="wrap">
         <div class="section-heading">
-          <span class="eyebrow">The favorites list</span>
-          <h2>Games I’m into.</h2>
-          <p>Roblox is the place to start. Here are a couple of action games I like, plus one very important bonus category.</p>
+          <span class="eyebrow">Player loadout</span>
+          <h2>My games &amp; power-ups.</h2>
+          <p>Welcome to the loadout screen: Roblox favorites, a word-game challenge, and the snack that fuels the next round.</p>
         </div>
         <div class="project-grid">
           <article class="project">
             <div class="project-art art-interface" aria-hidden="true">
               <div class="interface-card">
-                <div class="interface-top"><span>FIELD NOTES / 001</span><span>LIVE SIGNAL</span></div>
+                <div class="interface-top"><span>GAME LOBBY / 001</span><span>READY</span></div>
                 <div class="interface-chart">
                   <svg viewBox="0 0 320 88" preserveAspectRatio="none" aria-hidden="true">
-                    <defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#75e6de" stop-opacity=".35"/><stop offset="1" stop-color="#75e6de" stop-opacity="0"/></linearGradient></defs>
-                    <path d="M0 68 C32 62 32 32 63 45 S92 71 120 46 S161 20 184 40 S217 65 245 28 S283 45 320 12 L320 88 L0 88Z" fill="url(#chart-fill)"/>
-                    <path d="M0 68 C32 62 32 32 63 45 S92 71 120 46 S161 20 184 40 S217 65 245 28 S283 45 320 12" fill="none" stroke="#75e6de" stroke-width="2"/>
+                    <defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff7417" stop-opacity=".4"/><stop offset="1" stop-color="#ff7417" stop-opacity="0"/></linearGradient></defs>
+                    <path d="M20 70 L20 48 L65 48 L65 22 L110 22 L110 58 L160 58 L160 35 L210 35 L210 12 L270 12 L270 68 L300 68 L300 88 L20 88Z" fill="url(#chart-fill)"/>
+                    <path d="M20 70 L20 48 L65 48 L65 22 L110 22 L110 58 L160 58 L160 35 L210 35 L210 12 L270 12 L270 68 L300 68" fill="none" stroke="#ffb347" stroke-width="3"/>
                   </svg>
                 </div>
               </div>
             </div>
-            <span class="project-number">01 / 04</span>
-            <div class="project-content"><span class="project-tag">My gaming pick</span><h3>Roblox</h3><p>A whole world of games to explore, build, and play with friends.</p></div>
+            <span class="project-number">01 / 06</span>
+            <div class="project-content"><span class="project-tag">My gaming pick</span><h3>Roblox</h3><p>A whole world of games to jump into and explore.</p></div>
           </article>
           <article class="project">
-            <div class="project-art art-type" aria-hidden="true"><span class="type-mark">Aa</span></div>
-            <span class="project-number">02 / 04</span>
+            <div class="project-art art-type" aria-hidden="true"><span class="type-mark">VS</span></div>
+            <span class="project-number">02 / 06</span>
             <div class="project-content"><span class="project-tag">On Roblox</span><h3>Roblox Rivals</h3><p>Quick action, close matches, and always another round to play.</p></div>
           </article>
           <article class="project">
             <div class="project-art art-system" aria-hidden="true"><span class="system-shape"></span></div>
-            <span class="project-number">03 / 04</span>
+            <span class="project-number">03 / 06</span>
             <div class="project-content"><span class="project-tag">Another favorite</span><h3>Hypershot</h3><p>More fast-paced action for when I’m in the mood for a challenge.</p></div>
           </article>
           <article class="project">
             <div class="project-art art-motion" aria-hidden="true"><span class="motion-lines"><i></i><i></i><i></i></span></div>
-            <span class="project-number">04 / 04</span>
-            <div class="project-content"><span class="project-tag">Top-tier category</span><h3>Food!</h3><p>Games are great, but a tasty meal or snack is hard to beat.</p></div>
+            <span class="project-number">04 / 06</span>
+            <div class="project-content"><span class="project-tag">Word-game challenge</span><h3>Flipit</h3><p>A Wordle-inspired word game with its own twist. Can you crack it?</p><a class="project-link" id="flipit" href="https://github.com/mikeandikes1/flipit" target="_blank" rel="noopener noreferrer">Visit the Flipit repo <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project">
+            <div class="project-art art-snack" aria-hidden="true"><span class="snack-mark">2×</span></div>
+            <span class="project-number">05 / 06</span>
+            <div class="project-content"><span class="project-tag">Power-up</span><h3>Two Mars bars</h3><p>The legendary snack combo. Two bars, maximum energy.</p></div>
+          </article>
+          <article class="project">
+            <div class="project-art art-nerd" aria-hidden="true"><span class="nerd-mark">GG, NERDS</span></div>
+            <span class="project-number">06 / 06</span>
+            <div class="project-content"><span class="project-tag">Friendly lobby banter</span><h3>My friends are nerds</h3><p>Just jokes between teammates. Good friends, good games, good vibes.</p></div>
           </article>
         </div>
       </div>
@@ -351,13 +393,13 @@
       <div class="wrap">
         <div class="section-heading">
           <span class="eyebrow">The game plan</span>
-          <h2>Good times, in three steps.</h2>
-          <p>A reliable recipe for a fun day, whether I’m playing or taking a break.</p>
+          <h2>Ready up. Play. Refuel.</h2>
+          <p>The important steps in every great gaming session.</p>
         </div>
         <div class="approach-grid">
-          <article class="approach-item"><span class="step">01 — CHOOSE</span><h3>Pick your game</h3><p>Roblox, Rivals, Hypershot—what sounds fun today?</p></article>
-          <article class="approach-item"><span class="step">02 — PLAY</span><h3>Get in the game</h3><p>Try your best, have a laugh, and enjoy the match.</p></article>
-          <article class="approach-item"><span class="step">03 — REFUEL</span><h3>Snack break!</h3><p>Take a breather and enjoy something delicious.</p></article>
+          <article class="approach-item"><span class="step">01 — READY UP</span><h3>Pick your game</h3><p>Roblox, Rivals, Hypershot, or Flipit—choose your challenge.</p></article>
+          <article class="approach-item"><span class="step">02 — PLAY</span><h3>Bring good vibes</h3><p>Try your best, have a laugh, and keep the nerd jokes friendly.</p></article>
+          <article class="approach-item"><span class="step">03 — REFUEL</span><h3>Power-up break</h3><p>Two Mars bars. That's the loadout.</p></article>
         </div>
       </div>
     </section>
@@ -366,11 +408,11 @@
       <div class="contact-box wrap">
         <span class="contact-icon" aria-hidden="true">↗</span>
         <div>
-          <span class="eyebrow">Thanks for stopping by</span>
-          <h2>Game, snack, repeat.</h2>
-          <p>That’s my kind of fun. See you in the next round!</p>
+          <span class="eyebrow">MATCH READY</span>
+          <h2>See you in the lobby.</h2>
+          <p>Pick a game, grab a snack, and keep the friendly banter rolling. GG!</p>
         </div>
-        <a class="button button-primary" href="#work">See favorites again <span class="arrow" aria-hidden="true">↑</span></a>
+        <a class="button button-primary" href="#home">Back to spawn <span class="arrow" aria-hidden="true">↑</span></a>
       </div>
     </section>
   </main>
@@ -378,8 +420,8 @@
   <footer class="footer">
     <div class="footer-inner wrap">
       <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">M.</span><span>Michael</span></a>
-      <span>Made for fun. © <span id="year">2026</span> Michael.</span>
-      <div class="footer-links"><a href="#about">About</a><a href="#work">Favorites</a><a href="#home">Back to top ↑</a></div>
+      <span>GG — thanks for playing. © <span id="year">2026</span> Michael.</span>
+      <div class="footer-links"><a href="#about">About</a><a href="#work">Loadout</a><a href="#flipit">Flipit repo</a><a href="#home">Back to spawn ↑</a></div>
     </div>
   </footer>
   <script>
